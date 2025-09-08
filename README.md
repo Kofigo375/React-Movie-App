@@ -6,7 +6,7 @@ A modern React application for discovering and searching movies using The Movie 
 
 **[View Live App](https://movie-app-nkiv.vercel.app/)**
 
-Replace `your-app-name.vercel.app` with your actual Vercel URL.
+
 
 ## ✨ Features
 
@@ -14,7 +14,6 @@ Replace `your-app-name.vercel.app` with your actual Vercel URL.
 - 📱 Responsive design
 - ⭐ Movie ratings and details
 - 🎯 Popular movies discovery
-- 💾 Search analytics with Appwrite database
 
 ## 🛠️ Technologies Used
 
